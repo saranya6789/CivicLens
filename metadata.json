@@ -1,0 +1,6 @@
+{
+  "name": "CivicLens",
+  "description": "Community Issue Reporting Platform for residents and local administrators to report, search, and track neighborhood infrastructure and public facility issues.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
